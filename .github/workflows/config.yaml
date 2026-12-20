@@ -159,7 +159,7 @@ jobs:
       - name: Validate renovate.json
         env:
           # renovate: datasource=npm depName=renovate
-          version: 44.181.7
+          version: 44.264.1
         run: npx --yes --package "renovate@${version}" renovate-config-validator --strict
 
   # The one check that the ruleset requires, so a job can be added or renamed here without a change of the ruleset
